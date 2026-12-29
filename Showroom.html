@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW SHOWROOM</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="stripe" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <img src="images/LOGO%20REM.png" alt="BMW Logo" class="brand-img">
+        <div class="brand-text">
+          <h1>BMW <span class="cyan">SHOWROOM</span></h1>
+          <p>WHERE BEAUTY MEETS ENGINE</p>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="Showroom.html" class="active" aria-current="page">Showroom</a>
+        <a href="aboutus.html">About Us</a>
+      </nav>
+
+      <a href="#fleet" class="btn-outline">
+        EXPLORE GALLERY &rarr;
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <span class="tag">THE FLEET</span>
+      <h2>OUR <span>SHOWROOM</span></h2>
+      <p>
+        Explore the complete collection of high-performance driving machines, engineered for precision, luxury, and unmatched power.
+      </p>
+    </section>
+
+    <!-- NO-JS RADIO FILTER INPUTS -->
+    <input type="radio" name="filter" id="all" class="filter-input" checked>
+    <input type="radio" name="filter" id="m" class="filter-input">
+    <input type="radio" name="filter" id="track" class="filter-input">
+    <input type="radio" name="filter" id="ev" class="filter-input">
+
+    <div class="filters">
+      <label for="all">All</label>
+      <label for="m">M Power</label>
+      <label for="track">Track</label>
+      <label for="ev">Hybrid / EV</label>
+    </div>
+
+    <section id="fleet" class="grid" aria-label="BMW Showroom Vehicles">
+
+      <!-- CARD 1 -->
+      <article class="card m">
+        <div class="card-img">
+          <img src="images/sedan.jpg" alt="BMW M3 Competition sedan">
+          <span class="badge blue">M POWER</span>
+          <span class="code">G80</span>
+        </div>
+        <div class="card-body">
+          <h3>BMW M3 Competition</h3>
+          <p class="subtitle">3.0L BMW M TwinPower Turbo Inline-6 Sedan</p>
+          <div class="specs">
+            <div class="spec"><strong>503 HP</strong><span>Power</span></div>
+            <div class="spec"><strong>3.8s</strong><span>0-60 MPH</span></div>
+            <div class="spec"><strong>180</strong><span>MPH</span></div>
+          </div>
+          <a href="#car-1" class="btn">View Specifications &rarr;</a>
+        </div>
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="card track">
+        <div class="card-img">
+          <img src="images/CSL.jpg" alt="BMW M4 CSL">
+          <span class="badge red">TRACK EDITION</span>
+          <span class="code">G82 CSL</span>
+        </div>
+        <div class="card-body">
+          <h3>BMW M4 CSL</h3>
+          <p class="subtitle">3.0L TwinPower Turbo Lightweight Track Coupe</p>
+          <div class="specs">
+            <div class="spec"><strong>543 HP</strong><span>Power</span></div>
+            <div class="spec"><strong>3.6s</strong><span>0-60 MPH</span></div>
+            <div class="spec"><strong>191</strong><span>MPH</span></div>
+          </div>
+          <a href="#car-2" class="btn">View Specifications &rarr;</a>
+        </div>
+      </article>
+
+      <!-- CARD 3 -->
+      <article class="card ev">
+        <div class="card-img">
+          <img src="images/I8.jpg" alt="BMW i8 Roadster">
+          <span class="badge sky">HYBRID</span>
+          <span class="code">I15</span>
+        </div>
+        <div class="card-body">
+          <h3>BMW i8 Roadster</h3>
+          <p class="subtitle">1.5L eDrive Plug-in Hybrid Sports Roadster</p>
+          <div class="specs">
+            <div class="spec"><strong>369 HP</strong><span>Power</span></div>
+            <div class="spec"><strong>4.4s</strong><span>0-60 MPH</span></div>
+            <div class="spec"><strong>155</strong><span>MPH</span></div>
+          </div>
+          <a href="#car-3" class="btn">View Specifications &rarr;</a>
+        </div>
+      </article>
+
+      <!-- CARD 4 -->
+      <article class="card ev">
+        <div class="card-img">
+          <img src="images/BMW i7 xDrive60.jpg" alt="BMW i7 Sedan">
+          <span class="badge cyan-bg">ALL-ELECTRIC</span>
+          <span class="code">G70</span>
+        </div>
+        <div class="card-body">
+          <h3>BMW i7 xDrive60</h3>
+          <p class="subtitle">Dual Electric Motor Luxury Flagship Sedan</p>
+          <div class="specs">
+            <div class="spec"><strong>536 HP</strong><span>Power</span></div>
+            <div class="spec"><strong>4.5s</strong><span>0-60 MPH</span></div>
+            <div class="spec"><strong>149</strong><span>MPH</span></div>
+          </div>
+          <a href="#car-4" class="btn">View Specifications &rarr;</a>
+        </div>
+      </article>
+
+      <!-- CARD 5 -->
+      <article class="card m">
+        <div class="card-img">
+          <img src="images/BMW M5 COMPETITION.jpg" alt="BMW M5 Sedan">
+          <span class="badge blue">M POWER</span>
+          <span class="code">F90</span>
+        </div>
+        <div class="card-body">
+          <h3>BMW M5 Competition</h3>
+          <p class="subtitle">4.4L V8 M TwinPower Turbo Sedan</p>
+          <div class="specs">
+            <div class="spec"><strong>617 HP</strong><span>Power</span></div>
+            <div class="spec"><strong>3.1s</strong><span>0-60 MPH</span></div>
+            <div class="spec"><strong>190</strong><span>MPH</span></div>
+          </div>
+          <a href="#car-5" class="btn">View Specifications &rarr;</a>
+        </div>
+      </article>
+
+      <!-- CARD 6 -->
+      <article class="card m">
+        <div class="card-img">
+          <img src="images/BMW M8 GRAN COUPE.jpg" alt="BMW M8 Gran Coupe">
+          <span class="badge blue">M POWER</span>
+          <span class="code">F93</span>
+        </div>
+        <div class="card-body">
+          <h3>BMW M8 Gran Coupé</h3>
+          <p class="subtitle">4.4L V8 M TwinPower Turbo 4-Door Coupe</p>
+          <div class="specs">
+            <div class="spec"><strong>617 HP</strong><span>Power</span></div>
+            <div class="spec"><strong>3.0s</strong><span>0-60 MPH</span></div>
+            <div class="spec"><strong>190</strong><span>MPH</span></div>
+          </div>
+          <a href="#car-6" class="btn">View Specifications &rarr;</a>
+        </div>
+      </article>
+
+      <!-- CARD 7 -->
+      <article class="card track">
+        <div class="card-img">
+          <img src="images/BMW M4 CS.jpg" alt="BMW M4 CS">
+          <span class="badge red">CLUB SPORT</span>
+          <span class="code">G82 CS</span>
+        </div>
+        <div class="card-body">
+          <h3>BMW M4 CS</h3>
+          <p class="subtitle">3.0L TwinPower Turbo Track &amp; Street Coupe</p>
+          <div class="specs">
+            <div class="spec"><strong>543 HP</strong><span>Power</span></div>
+            <div class="spec"><strong>3.2s</strong><span>0-60 MPH</span></div>
+            <div class="spec"><strong>188</strong><span>MPH</span></div>
+          </div>
+          <a href="#car-7" class="btn">View Specifications &rarr;</a>
+        </div>
+      </article>
+
+      <!-- CARD 8 -->
+      <article class="card track">
+        <div class="card-img">
+          <img src="images/BMW M4 GT3.jpg" alt="BMW M4 GT3">
+          <span class="badge red">GT3 RACE CAR</span>
+          <span class="code">G82 GT3</span>
+        </div>
+        <div class="card-body">
+          <h3>BMW M4 GT3</h3>
+          <p class="subtitle">3.0L P58 Inline-6 FIA GT3 Competition Racer</p>
+          <div class="specs">
+            <div class="spec"><strong>590 HP</strong><span>Power</span></div>
+            <div class="spec"><strong>~2.9s</strong><span>0-60 MPH</span></div>
+            <div class="spec"><strong>175</strong><span>MPH</span></div>
+          </div>
+          <a href="#car-8" class="btn">View Specifications &rarr;</a>
+        </div>
+      </article>
+
+      <!-- CARD 9 -->
+      <article class="card ev">
+        <div class="card-img">
+          <img src="images/BMW iX5 Hydrogen.jpeg" alt="BMW iX5 Hydrogen">
+          <span class="badge cyan-bg">HYDROGEN FCEV</span>
+          <span class="code">G05 FCEV</span>
+        </div>
+        <div class="card-body">
+          <h3>BMW iX5 Hydrogen</h3>
+          <p class="subtitle">Zero-Emission Hydrogen Fuel Cell SAV</p>
+          <div class="specs">
+            <div class="spec"><strong>401 HP</strong><span>Power</span></div>
+            <div class="spec"><strong>5.9s</strong><span>0-60 MPH</span></div>
+            <div class="spec"><strong>115</strong><span>MPH</span></div>
+          </div>
+          <a href="#car-9" class="btn">View Specifications &rarr;</a>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- PURE CSS POPUPS (:target) -->
+
+  <!-- POPUP 1: M3 Competition -->
+  <div id="car-1" class="popup">
+    <a href="#fleet" class="bg" aria-label="Close"></a>
+    <div class="box">
+      <a href="#fleet" class="close" aria-label="Close">&times;</a>
+      <div class="top">
+        <img src="images/sedan.jpg" alt="BMW M3 Competition">
+        <div class="overlay">
+          <div class="tags">
+            <span class="badge static blue">M POWER</span>
+            <span class="code static">G80</span>
+          </div>
+          <h3>BMW M3 Competition</h3>
+          <p>3.0L BMW M TwinPower Turbo Inline-6 Sedan</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="stats">
+          <div class="spec"><strong>503 HP</strong><span>Power</span></div>
+          <div class="spec"><strong>3.8s</strong><span>0-60 MPH</span></div>
+          <div class="spec"><strong>180</strong><span>Top MPH</span></div>
+        </div>
+        <h4 class="title">Engine &amp; Performance</h4>
+        <div class="table">
+          <div class="row"><span class="key">Engine</span><span class="val">3.0L BMW M TwinPower Turbo Inline-6 (S58)</span></div>
+          <div class="row"><span class="key">Horsepower</span><span class="val">503 HP @ 6,250 rpm</span></div>
+          <div class="row"><span class="key">Torque</span><span class="val">479 lb-ft @ 2,750–5,500 rpm</span></div>
+          <div class="row"><span class="key">0–60 mph</span><span class="val">3.8s (RWD) / 3.4s (xDrive)</span></div>
+          <div class="row"><span class="key">Transmission</span><span class="val">8-speed M Steptronic with Drivelogic</span></div>
+          <div class="row"><span class="key">Drivetrain</span><span class="val">RWD (optional M xDrive AWD)</span></div>
+        </div>
+        <h4 class="title">Dimensions &amp; Weight</h4>
+        <div class="table">
+          <div class="row"><span class="key">Curb Weight</span><span class="val">~3,840 lbs (RWD) / ~3,990 lbs (xDrive)</span></div>
+          <div class="row"><span class="key">Length / Width / Height</span><span class="val">189.1 in / 74.3 in / 56.4 in</span></div>
+          <div class="row"><span class="key">Wheelbase</span><span class="val">112.5 in</span></div>
+        </div>
+        <h4 class="title">Key Features &amp; Tech</h4>
+        <ul class="list">
+          <li>Active M Differential &amp; Adaptive M Suspension</li>
+          <li>BMW Curved Display with iDrive 8 &amp; M-specific gauges</li>
+          <li>M Drive Professional with Track Mode &amp; Drift Analyzer</li>
+          <li>Optional M Carbon Bucket Seats &amp; M Carbon Ceramic Brakes</li>
+        </ul>
+        <div class="foot">
+          <a href="#car-9" class="pbtn">&larr; Previous</a>
+          <span class="count">1 / 9</span>
+          <a href="#car-2" class="pbtn">Next &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP 2: M4 CSL -->
+  <div id="car-2" class="popup">
+    <a href="#fleet" class="bg" aria-label="Close"></a>
+    <div class="box">
+      <a href="#fleet" class="close" aria-label="Close">&times;</a>
+      <div class="top">
+        <img src="images/CSL.jpg" alt="BMW M4 CSL">
+        <div class="overlay">
+          <div class="tags">
+            <span class="badge static red">TRACK EDITION</span>
+            <span class="code static">G82 CSL</span>
+          </div>
+          <h3>BMW M4 CSL</h3>
+          <p>3.0L TwinPower Turbo Lightweight Track Coupe</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="stats">
+          <div class="spec"><strong>543 HP</strong><span>Power</span></div>
+          <div class="spec"><strong>3.6s</strong><span>0-60 MPH</span></div>
+          <div class="spec"><strong>191</strong><span>Top MPH</span></div>
+        </div>
+        <h4 class="title">Engine &amp; Performance</h4>
+        <div class="table">
+          <div class="row"><span class="key">Engine</span><span class="val">3.0L BMW M TwinPower Turbo Inline-6 (High-boost S58)</span></div>
+          <div class="row"><span class="key">Horsepower</span><span class="val">543 HP @ 6,250 rpm</span></div>
+          <div class="row"><span class="key">Torque</span><span class="val">479 lb-ft @ 2,750–5,950 rpm</span></div>
+          <div class="row"><span class="key">0–60 mph</span><span class="val">3.6 seconds</span></div>
+          <div class="row"><span class="key">Transmission</span><span class="val">8-speed M Steptronic with Drivelogic</span></div>
+          <div class="row"><span class="key">Drivetrain</span><span class="val">Rear-Wheel Drive (RWD)</span></div>
+        </div>
+        <h4 class="title">Dimensions &amp; Weight</h4>
+        <div class="table">
+          <div class="row"><span class="key">Curb Weight</span><span class="val">~3,640 lbs (240 lbs lighter than M4 Competition)</span></div>
+          <div class="row"><span class="key">Length / Width / Height</span><span class="val">188.7 in / 74.3 in / 54.6 in</span></div>
+          <div class="row"><span class="key">Wheelbase</span><span class="val">112.5 in</span></div>
+        </div>
+        <h4 class="title">Key Features &amp; Tech</h4>
+        <ul class="list">
+          <li>Rear-seat delete with integrated helmet storage</li>
+          <li>Titanium rear silencer, CFRP roof, hood &amp; trunk lid</li>
+          <li>Standard M Carbon Ceramic Brakes &amp; M Carbon Full Bucket Seats</li>
+          <li>Laserlight yellow daytime running lights (CSL signature)</li>
+        </ul>
+        <div class="foot">
+          <a href="#car-1" class="pbtn">&larr; Previous</a>
+          <span class="count">2 / 9</span>
+          <a href="#car-3" class="pbtn">Next &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP 3: i8 Roadster -->
+  <div id="car-3" class="popup">
+    <a href="#fleet" class="bg" aria-label="Close"></a>
+    <div class="box">
+      <a href="#fleet" class="close" aria-label="Close">&times;</a>
+      <div class="top">
+        <img src="images/I8.jpg" alt="BMW i8 Roadster">
+        <div class="overlay">
+          <div class="tags">
+            <span class="badge static sky">HYBRID</span>
+            <span class="code static">I15</span>
+          </div>
+          <h3>BMW i8 Roadster</h3>
+          <p>1.5L eDrive Plug-in Hybrid Sports Roadster</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="stats">
+          <div class="spec"><strong>369 HP</strong><span>Power</span></div>
+          <div class="spec"><strong>4.4s</strong><span>0-60 MPH</span></div>
+          <div class="spec"><strong>155</strong><span>Top MPH</span></div>
+        </div>
+        <h4 class="title">Engine &amp; Performance</h4>
+        <div class="table">
+          <div class="row"><span class="key">Powertrain</span><span class="val">1.5L Turbo Inline-3 + BMW eDrive Electric Motor</span></div>
+          <div class="row"><span class="key">Combined Output</span><span class="val">369 HP / 420 lb-ft</span></div>
+          <div class="row"><span class="key">Top Speed</span><span class="val">155 mph (75 mph pure electric)</span></div>
+          <div class="row"><span class="key">Transmission</span><span class="val">6-speed Steptronic (rear) / 2-speed auto (front)</span></div>
+          <div class="row"><span class="key">Drivetrain</span><span class="val">All-Wheel Drive (Hybrid eAWD)</span></div>
+        </div>
+        <h4 class="title">Battery &amp; Dimensions</h4>
+        <div class="table">
+          <div class="row"><span class="key">Battery Capacity</span><span class="val">11.6 kWh Lithium-ion (~18 mi EPA EV range)</span></div>
+          <div class="row"><span class="key">Curb Weight</span><span class="val">~3,513 lbs</span></div>
+          <div class="row"><span class="key">Length / Width / Height</span><span class="val">184.6 in / 76.5 in / 50.8 in</span></div>
+        </div>
+        <h4 class="title">Key Features &amp; Tech</h4>
+        <ul class="list">
+          <li>Carbon-fiber-reinforced plastic (CFRP) LifeDrive architecture</li>
+          <li>Iconic dihedral (butterfly) doors</li>
+          <li>Retractable soft-top roof (opens/closes in 15s up to 31 mph)</li>
+          <li>Dynamic Damper Control &amp; eDrive driving modes</li>
+        </ul>
+        <div class="foot">
+          <a href="#car-2" class="pbtn">&larr; Previous</a>
+          <span class="count">3 / 9</span>
+          <a href="#car-4" class="pbtn">Next &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP 4: i7 xDrive60 -->
+  <div id="car-4" class="popup">
+    <a href="#fleet" class="bg" aria-label="Close"></a>
+    <div class="box">
+      <a href="#fleet" class="close" aria-label="Close">&times;</a>
+      <div class="top">
+        <img src="images/BMW i7 xDrive60.jpg" alt="BMW i7 xDrive60">
+        <div class="overlay">
+          <div class="tags">
+            <span class="badge static cyan-bg">ALL-ELECTRIC</span>
+            <span class="code static">G70</span>
+          </div>
+          <h3>BMW i7 xDrive60</h3>
+          <p>Dual Electric Motor Luxury Flagship Sedan</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="stats">
+          <div class="spec"><strong>536 HP</strong><span>Power</span></div>
+          <div class="spec"><strong>4.5s</strong><span>0-60 MPH</span></div>
+          <div class="spec"><strong>149</strong><span>Top MPH</span></div>
+        </div>
+        <h4 class="title">Powertrain &amp; Performance</h4>
+        <div class="table">
+          <div class="row"><span class="key">Powertrain</span><span class="val">Dual Electrically Excited Synchronous Motors (eDrive)</span></div>
+          <div class="row"><span class="key">Combined Output</span><span class="val">536 HP (400 kW / 544 PS)</span></div>
+          <div class="row"><span class="key">Torque</span><span class="val">745 Nm (~549 lb-ft)</span></div>
+          <div class="row"><span class="key">0–60 mph</span><span class="val">4.5 seconds</span></div>
+          <div class="row"><span class="key">Drivetrain</span><span class="val">xDrive Dual-Motor All-Wheel Drive</span></div>
+        </div>
+        <h4 class="title">Battery &amp; Dimensions</h4>
+        <div class="table">
+          <div class="row"><span class="key">Battery Capacity</span><span class="val">101.7 kWh usable (105.7 kWh nominal)</span></div>
+          <div class="row"><span class="key">Range</span><span class="val">510 km EVDB real range / 625 km WLTP</span></div>
+          <div class="row"><span class="key">Length / Width / Height</span><span class="val">5,391 mm / 1,950 mm / 1,544 mm</span></div>
+          <div class="row"><span class="key">Wheelbase</span><span class="val">3,215 mm (126.6 in)</span></div>
+        </div>
+        <h4 class="title">Key Features &amp; Tech</h4>
+        <ul class="list">
+          <li>Available 31.3-inch 8K BMW Theatre Screen</li>
+          <li>Automatic doors with soft-close &amp; Interaction Bar</li>
+          <li>Two-axle self-leveling air suspension with Integral Active Steering</li>
+          <li>Bowers &amp; Wilkins Diamond Surround Sound (optional)</li>
+        </ul>
+        <div class="foot">
+          <a href="#car-3" class="pbtn">&larr; Previous</a>
+          <span class="count">4 / 9</span>
+          <a href="#car-5" class="pbtn">Next &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP 5: M5 Competition -->
+  <div id="car-5" class="popup">
+    <a href="#fleet" class="bg" aria-label="Close"></a>
+    <div class="box">
+      <a href="#fleet" class="close" aria-label="Close">&times;</a>
+      <div class="top">
+        <img src="images/BMW M5 COMPETITION.jpg" alt="BMW M5 Competition">
+        <div class="overlay">
+          <div class="tags">
+            <span class="badge static blue">M POWER</span>
+            <span class="code static">F90</span>
+          </div>
+          <h3>BMW M5 Competition</h3>
+          <p>4.4L V8 M TwinPower Turbo Sedan</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="stats">
+          <div class="spec"><strong>617 HP</strong><span>Power</span></div>
+          <div class="spec"><strong>3.1s</strong><span>0-60 MPH</span></div>
+          <div class="spec"><strong>190</strong><span>Top MPH</span></div>
+        </div>
+        <h4 class="title">Engine &amp; Performance</h4>
+        <div class="table">
+          <div class="row"><span class="key">Engine</span><span class="val">4.4L M TwinPower Turbo V8 (S63B44B, 4,395 cc)</span></div>
+          <div class="row"><span class="key">Horsepower</span><span class="val">617 HP @ 6,000 rpm</span></div>
+          <div class="row"><span class="key">Torque</span><span class="val">553 lb-ft (750 Nm) @ 1,800 rpm</span></div>
+          <div class="row"><span class="key">Transmission</span><span class="val">8-speed M Steptronic Automatic</span></div>
+          <div class="row"><span class="key">Drivetrain</span><span class="val">M xDrive AWD with selectable 2WD mode</span></div>
+        </div>
+        <h4 class="title">Dimensions &amp; Weight</h4>
+        <div class="table">
+          <div class="row"><span class="key">Curb Weight</span><span class="val">4,385 lbs (1,989 kg)</span></div>
+          <div class="row"><span class="key">Trunk Capacity</span><span class="val">530 L (18.7 cu ft)</span></div>
+        </div>
+        <h4 class="title">Key Features &amp; Tech</h4>
+        <ul class="list">
+          <li>Active M Differential &amp; Track-tuned Competition chassis</li>
+          <li>M Sport exhaust system with black chrome quad tailpipes</li>
+          <li>Carbon-fiber-reinforced plastic (CFRP) roof</li>
+          <li>BMW Live Cockpit Professional with M-specific Head-Up Display</li>
+        </ul>
+        <div class="foot">
+          <a href="#car-4" class="pbtn">&larr; Previous</a>
+          <span class="count">5 / 9</span>
+          <a href="#car-6" class="pbtn">Next &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP 6: M8 Gran Coupé -->
+  <div id="car-6" class="popup">
+    <a href="#fleet" class="bg" aria-label="Close"></a>
+    <div class="box">
+      <a href="#fleet" class="close" aria-label="Close">&times;</a>
+      <div class="top">
+        <img src="images/BMW M8 GRAN COUPE.jpg" alt="BMW M8 Gran Coupé">
+        <div class="overlay">
+          <div class="tags">
+            <span class="badge static blue">M POWER</span>
+            <span class="code static">F93</span>
+          </div>
+          <h3>BMW M8 Gran Coupé</h3>
+          <p>4.4L V8 M TwinPower Turbo 4-Door Coupe</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="stats">
+          <div class="spec"><strong>617 HP</strong><span>Power</span></div>
+          <div class="spec"><strong>3.0s</strong><span>0-60 MPH</span></div>
+          <div class="spec"><strong>190</strong><span>Top MPH</span></div>
+        </div>
+        <h4 class="title">Engine &amp; Performance</h4>
+        <div class="table">
+          <div class="row"><span class="key">Engine</span><span class="val">4.4L M TwinPower Turbo V8</span></div>
+          <div class="row"><span class="key">Horsepower</span><span class="val">617 HP (625 PS / 460 kW) @ 6,000 rpm</span></div>
+          <div class="row"><span class="key">Torque</span><span class="val">553 lb-ft @ 1,800 rpm</span></div>
+          <div class="row"><span class="key">Transmission</span><span class="val">8-speed M Steptronic Automatic</span></div>
+          <div class="row"><span class="key">Drivetrain</span><span class="val">M xDrive AWD with Active M Differential</span></div>
+        </div>
+        <h4 class="title">Dimensions &amp; Weight</h4>
+        <div class="table">
+          <div class="row"><span class="key">Curb Weight</span><span class="val">4,480 lbs</span></div>
+          <div class="row"><span class="key">Body Style</span><span class="val">4-Door Gran Coupé</span></div>
+        </div>
+        <h4 class="title">Key Features &amp; Tech</h4>
+        <ul class="list">
+          <li>Adaptive M Suspension with electronically controlled dampers</li>
+          <li>Integrated brake system with Comfort &amp; Sport pedal feel</li>
+          <li>Extended Merino leather &amp; M Sport seats</li>
+          <li>M Mode button for Road, Sport &amp; Track configurations</li>
+        </ul>
+        <div class="foot">
+          <a href="#car-5" class="pbtn">&larr; Previous</a>
+          <span class="count">6 / 9</span>
+          <a href="#car-7" class="pbtn">Next &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP 7: M4 CS -->
+  <div id="car-7" class="popup">
+    <a href="#fleet" class="bg" aria-label="Close"></a>
+    <div class="box">
+      <a href="#fleet" class="close" aria-label="Close">&times;</a>
+      <div class="top">
+        <img src="images/BMW M4 CS.jpg" alt="BMW M4 CS">
+        <div class="overlay">
+          <div class="tags">
+            <span class="badge static red">CLUB SPORT</span>
+            <span class="code static">G82 CS</span>
+          </div>
+          <h3>BMW M4 CS</h3>
+          <p>3.0L TwinPower Turbo Track &amp; Street Coupe</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="stats">
+          <div class="spec"><strong>543 HP</strong><span>Power</span></div>
+          <div class="spec"><strong>3.2s</strong><span>0-60 MPH</span></div>
+          <div class="spec"><strong>188</strong><span>Top MPH</span></div>
+        </div>
+        <h4 class="title">Engine &amp; Performance</h4>
+        <div class="table">
+          <div class="row"><span class="key">Engine</span><span class="val">3.0L M TwinPower Turbo Inline-6 (2,993 cc)</span></div>
+          <div class="row"><span class="key">Horsepower</span><span class="val">543 bhp @ 6,250 rpm</span></div>
+          <div class="row"><span class="key">Torque</span><span class="val">650 Nm @ 2,750–5,950 rpm</span></div>
+          <div class="row"><span class="key">0–60 mph</span><span class="val">3.2 seconds</span></div>
+          <div class="row"><span class="key">Drivetrain</span><span class="val">M xDrive AWD with 8-speed M Steptronic</span></div>
+        </div>
+        <h4 class="title">Dimensions &amp; Weight</h4>
+        <div class="table">
+          <div class="row"><span class="key">Length / Width</span><span class="val">4,794 mm / 1,887 mm</span></div>
+          <div class="row"><span class="key">Wheelbase</span><span class="val">2,857 mm (112.5 in)</span></div>
+        </div>
+        <h4 class="title">Key Features &amp; Tech</h4>
+        <ul class="list">
+          <li>Extensive CFRP lightweight components (roof, hood, splitter)</li>
+          <li>Yellow GT-inspired daytime running lights</li>
+          <li>Titanium rear silencer &amp; M Carbon bucket seats</li>
+          <li>Track-calibrated chassis, kinematics &amp; steering</li>
+        </ul>
+        <div class="foot">
+          <a href="#car-6" class="pbtn">&larr; Previous</a>
+          <span class="count">7 / 9</span>
+          <a href="#car-8" class="pbtn">Next &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP 8: M4 GT3 -->
+  <div id="car-8" class="popup">
+    <a href="#fleet" class="bg" aria-label="Close"></a>
+    <div class="box">
+      <a href="#fleet" class="close" aria-label="Close">&times;</a>
+      <div class="top">
+        <img src="images/BMW M4 GT3.jpg" alt="BMW M4 GT3">
+        <div class="overlay">
+          <div class="tags">
+            <span class="badge static red">GT3 RACE CAR</span>
+            <span class="code static">G82 GT3</span>
+          </div>
+          <h3>BMW M4 GT3</h3>
+          <p>3.0L P58 Inline-6 FIA GT3 Competition Racer</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="stats">
+          <div class="spec"><strong>590 HP</strong><span>Power</span></div>
+          <div class="spec"><strong>~2.9s</strong><span>0-60 MPH</span></div>
+          <div class="spec"><strong>175</strong><span>Top MPH</span></div>
+        </div>
+        <h4 class="title">Engine &amp; Performance</h4>
+        <div class="table">
+          <div class="row"><span class="key">Engine</span><span class="val">3.0L P58 M TwinPower Turbo Inline-6</span></div>
+          <div class="row"><span class="key">Horsepower</span><span class="val">Up to 590 HP (BoP dependent)</span></div>
+          <div class="row"><span class="key">Transmission</span><span class="val">Xtrac 6-speed sequential racing gearbox</span></div>
+          <div class="row"><span class="key">Drivetrain</span><span class="val">Rear-Wheel Drive with racing clutch</span></div>
+        </div>
+        <h4 class="title">Chassis &amp; Tech</h4>
+        <ul class="list">
+          <li>FIA GT3 homologated race chassis with full carbon-fiber aero</li>
+          <li>Quick-release carbon-fiber front and rear bodywork</li>
+          <li>Fanatec-co-developed quick-release carbon steering wheel</li>
+          <li>Integrated air jack system &amp; endurance-spec AP Racing brakes</li>
+        </ul>
+        <div class="foot">
+          <a href="#car-7" class="pbtn">&larr; Previous</a>
+          <span class="count">8 / 9</span>
+          <a href="#car-9" class="pbtn">Next &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP 9: iX5 Hydrogen -->
+  <div id="car-9" class="popup">
+    <a href="#fleet" class="bg" aria-label="Close"></a>
+    <div class="box">
+      <a href="#fleet" class="close" aria-label="Close">&times;</a>
+      <div class="top">
+        <img src="images/BMW iX5 Hydrogen.jpeg" alt="BMW iX5 Hydrogen">
+        <div class="overlay">
+          <div class="tags">
+            <span class="badge static cyan-bg">HYDROGEN FCEV</span>
+            <span class="code static">G05 FCEV</span>
+          </div>
+          <h3>BMW iX5 Hydrogen</h3>
+          <p>Zero-Emission Hydrogen Fuel Cell SAV</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="stats">
+          <div class="spec"><strong>401 HP</strong><span>Power</span></div>
+          <div class="spec"><strong>5.9s</strong><span>0-60 MPH</span></div>
+          <div class="spec"><strong>115</strong><span>Top MPH</span></div>
+        </div>
+        <h4 class="title">Powertrain &amp; Performance</h4>
+        <div class="table">
+          <div class="row"><span class="key">Powertrain</span><span class="val">Hydrogen Fuel Cell + 5th-gen BMW eDrive motor</span></div>
+          <div class="row"><span class="key">Total Output</span><span class="val">401 HP</span></div>
+          <div class="row"><span class="key">Emissions</span><span class="val">Water vapor only (zero tailpipe CO₂)</span></div>
+          <div class="row"><span class="key">Refueling Time</span><span class="val">3–4 minutes at 700-bar hydrogen station</span></div>
+          <div class="row"><span class="key">Storage</span><span class="val">Two CFRP 700-bar hydrogen tanks</span></div>
+        </div>
+        <h4 class="title">Key Features &amp; Tech</h4>
+        <ul class="list">
+          <li>Electric driving with fast gas-like refueling</li>
+          <li>High-performance power buffer battery for peak acceleration</li>
+          <li>3D-printed aerodynamic components &amp; sustainable materials</li>
+          <li>BMW iDrive with dedicated hydrogen flow &amp; range displays</li>
+        </ul>
+        <div class="foot">
+          <a href="#car-8" class="pbtn">&larr; Previous</a>
+          <span class="count">9 / 9</span>
+          <a href="#car-1" class="pbtn">Next &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <p>&copy; 2026 BMW SHOWROOM. A gallery for people who love BMWs.</p>
+      <div class="links">
+        <a href="https://www.instagram.com/bmw/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.youtube.com/@BMW" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://x.com/BMW" target="_blank" rel="noopener noreferrer">Twitter</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

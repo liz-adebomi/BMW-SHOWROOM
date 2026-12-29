@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW SHOWROOM</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="stripe" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <img src="images/LOGO%20REM.png" alt="BMW Logo" class="brand-img">
+        <div class="brand-text">
+          <h1>BMW <span class="cyan">SHOWROOM</span></h1>
+          <p>WHERE BEAUTY MEETS ENGINE</p>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="Showroom.html">Showroom</a>
+        <a href="aboutus.html">About Us</a>
+      </nav>
+
+      <a href="Showroom.html#fleet" class="btn-outline">
+        EXPLORE GALLERY &rarr;
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-container">
+        <h2 id="hero-heading" class="hero-title">
+          BUILT FOR THE<br>
+          <span class="gradient-word">OBSESSED.</span>
+        </h2>
+
+        <p class="hero-subtitle">
+          Step inside a BMW gallery where M-division icons, track specials, and plug-in hybrid engineering live side by side.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="Showroom.html" class="hero-btn hero-btn-primary">Enter Gallery &rarr;</a>
+          <a href="aboutus.html" class="hero-btn hero-btn-secondary">Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="spotlight-section" aria-labelledby="spotlight-heading">
+      <div class="spotlight-header">
+        <span class="spotlight-kicker">CURATED PREVIEW</span>
+        <h2 id="spotlight-heading" class="spotlight-title">
+          SPOTLIGHT <span>BUILDS</span>
+        </h2>
+        <p class="spotlight-subtitle">
+          Three benchmark machines defining modern Bavarian performance, track obsession, and hybrid design.
+        </p>
+      </div>
+
+      <div class="spotlight-grid">
+        <article class="spotlight-card">
+          <div class="spotlight-media">
+            <img src="images/sedan.jpg" alt="BMW M3 Competition xDrive Sedan">
+            <span class="spotlight-badge badge-m-solid">M POWER</span>
+            <span class="chassis-tag">G80</span>
+          </div>
+
+          <div class="spotlight-body">
+            <h3>BMW M3 Competition xDrive Sedan</h3>
+            <p class="spotlight-desc">3.0L S58 TwinPower Turbo Inline-6</p>
+
+            <div class="telemetry-strip">
+              <div class="telemetry-cell">
+                <strong>503 HP</strong>
+                <span>POWER</span>
+              </div>
+              <div class="telemetry-cell">
+                <strong>3.4s</strong>
+                <span>0-60</span>
+              </div>
+              <div class="telemetry-cell">
+                <strong>180</strong>
+                <span>MPH</span>
+              </div>
+            </div>
+
+            <a href="Showroom.html#car-1" class="btn-specs">VIEW SPECIFICATIONS &rarr;</a>
+          </div>
+        </article>
+
+        <article class="spotlight-card">
+          <div class="spotlight-media">
+            <img src="images/CSL.jpg" alt="BMW M4 CSL Coupe">
+            <span class="spotlight-badge badge-limited">LIMITED</span>
+            <span class="chassis-tag">G82 CSL</span>
+          </div>
+
+          <div class="spotlight-body">
+            <h3>BMW M4 CSL Coupe</h3>
+            <p class="spotlight-desc">Carbon-Fiber Lightweight Track Icon</p>
+
+            <div class="telemetry-strip">
+              <div class="telemetry-cell">
+                <strong>543 HP</strong>
+                <span>POWER</span>
+              </div>
+              <div class="telemetry-cell">
+                <strong>3.6s</strong>
+                <span>0-60</span>
+              </div>
+              <div class="telemetry-cell">
+                <strong>191</strong>
+                <span>MPH</span>
+              </div>
+            </div>
+
+            <a href="Showroom.html#car-2" class="btn-specs">VIEW SPECIFICATIONS &rarr;</a>
+          </div>
+        </article>
+
+        <article class="spotlight-card">
+          <div class="spotlight-media">
+            <img src="images/I8.jpg" alt="BMW i8 Roadster Hybrid">
+            <span class="spotlight-badge badge-hybrid-solid">HYBRID</span>
+            <span class="chassis-tag">I15</span>
+          </div>
+
+          <div class="spotlight-body">
+            <h3>BMW i8 Roadster Hybrid</h3>
+            <p class="spotlight-desc">1.5L eDrive Plug-in Hybrid Roadster</p>
+
+            <div class="telemetry-strip">
+              <div class="telemetry-cell">
+                <strong>369 HP</strong>
+                <span>POWER</span>
+              </div>
+              <div class="telemetry-cell">
+                <strong>4.4s</strong>
+                <span>0-60</span>
+              </div>
+              <div class="telemetry-cell">
+                <strong>155</strong>
+                <span>MPH</span>
+              </div>
+            </div>
+
+            <a href="Showroom.html#car-3" class="btn-specs">VIEW SPECIFICATIONS &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <p>&copy; 2026 BMW SHOWROOM. A gallery for people who love BMWs.</p>
+      <div class="links">
+        <a href="https://www.instagram.com/bmw/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.youtube.com/@BMW" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://x.com/BMW" target="_blank" rel="noopener noreferrer">Twitter</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
